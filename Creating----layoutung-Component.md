@@ -1,5 +1,6 @@
 * Creating component
-`
+
+```
   // bad
   import React from 'react';
 
@@ -13,4 +14,4 @@
   class Todo extends Component {
      .....
   }
-`
+```
