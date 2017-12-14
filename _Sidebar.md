@@ -1,0 +1,1 @@
+[Home](URL_to_wiki)
