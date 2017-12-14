@@ -1,1 +1,2 @@
-[Home](URL_to_wiki)
+[Home](https://github.com/juztinlazaro/burger-builder-test-app/wiki)
+[Style guid](https://github.com/juztinlazaro/burger-builder-test-app/wiki)
