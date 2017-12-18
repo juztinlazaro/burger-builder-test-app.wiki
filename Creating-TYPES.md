@@ -12,6 +12,10 @@
    // bad
    get_todo_application_epic: 'get_todo_application_epic',
    get_todo_application_success: 'get_todo_application_success'
+
+   // good 
+   GET_TODO_APPLICATION_EPIC: 'GET_TODO_APPLICATION_EPIC',
+   GET_TODO_APPLICATION_SUCCESS: 'GET_TODO_APPLICATION_SUCCESS',
   ```
 
   WITH EPIC
