@@ -1,4 +1,5 @@
 ### [Home](https://github.com/juztinlazaro/burger-builder-test-app/wiki)
 ### [Style guide](https://github.com/juztinlazaro/burger-builder-test-app/wiki/Style-Guide)
+  * [Strictly use of ES6](https://github.com/juztinlazaro/burger-builder-test-app/wiki/Strictly-use-of-ES6) 
   * [Creating and layout Component](https://github.com/juztinlazaro/burger-builder-test-app/wiki/Creating----layout-Component)
-   * [Creating TYPES](https://github.com/juztinlazaro/burger-builder-test-app/wiki/Creating-TYPES)
+  * [Creating TYPES](https://github.com/juztinlazaro/burger-builder-test-app/wiki/Creating-TYPES)
