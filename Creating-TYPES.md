@@ -7,7 +7,7 @@
    - EPIC for request
    - success for saving in reducer
 
-  UPPERCASE
+ ###  UPPERCASE
   ```
    // bad
    get_todo_application_epic: 'get_todo_application_epic',
@@ -18,7 +18,7 @@
    GET_TODO_APPLICATION_SUCCESS: 'GET_TODO_APPLICATION_SUCCESS',
   ```
 
-  WITH EPIC
+  ### WITH EPIC
   ```
     // BAD
     GET_TODO_APPLICATION: 'GET_TODO_APPLICATION',
@@ -28,7 +28,7 @@
     GET_TODO_APPLICATION_SUCCESS: 'GET_TODO_APPLICATION_SUCCESS',
   ```
 
-  GROUPING UP THE TYPES
+ ###  GROUPING UP THE TYPES
   ```
    //BAD
    GET_TODO_APPLICATION_EPIC: 'GET_TODO_APPLICATION_EPIC',
