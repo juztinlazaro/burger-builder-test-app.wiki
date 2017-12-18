@@ -4,7 +4,8 @@ Dont use ES5, use ES6 if can
  // BAD
   return {
     ...state,
-    TodoList: TodoList.contact(todo),
+    TodoList: TodoList.concat(todo),
+    TodoNames: TodoNames.concat()
   }
   
   // good
