@@ -10,7 +10,7 @@
   ```
    // bad
    get_todo_application_epic: 'get_todo_application_epic',
-   get_todo_application: 'get_todo_applications'
+   get_todo_application: 'get_todo_application'
 
    // good 
    GET_TODO_APPLICATION_EPIC: 'GET_TODO_APPLICATION_EPIC',
