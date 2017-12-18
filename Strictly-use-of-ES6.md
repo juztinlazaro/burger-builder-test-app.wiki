@@ -1,3 +1,5 @@
+Dont use ES5, use ES6 if can
+
 ```
  // BAD
   return {
@@ -30,3 +32,7 @@
 
   // good
   const ToodSuccessMessage = `api.todo.com/${todoTitle}/${todoDescription}`
+```
+
+more info here
+  https://github.com/lukehoban/es6features
