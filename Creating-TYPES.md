@@ -5,7 +5,6 @@
 * One space in every related types
 * Request type always has EPIC and SUCCESS, 
    - EPIC for request
-   - SUCCESS for saving in reducer
 
  ###  UPPERCASE
   ```
