@@ -10,7 +10,11 @@ Dont use ES5, use ES6 if can
   // good
   return {
     ...state,
-    TodoList: ...todo,
+    TodoList: [...TodoList, todo],
+    TodoNames: {
+       ...todoNames,
+       names,
+    }
   }
 ```
 
@@ -36,3 +40,4 @@ Dont use ES5, use ES6 if can
 
 more info here
   https://github.com/lukehoban/es6features
+  http://es6katas.org/
