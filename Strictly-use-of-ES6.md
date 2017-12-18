@@ -40,5 +40,5 @@ Dont use ES5, use ES6 if can
 ```
 
 more info here
-  https://github.com/lukehoban/es6features
-  http://es6katas.org/
+  ### https://github.com/lukehoban/es6features
+  ### http://es6katas.org/
